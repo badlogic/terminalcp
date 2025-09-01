@@ -13,7 +13,8 @@
 		"prepublishOnly": "npm run clean && npm run build",
 		"check": "biome check --write . && tsc --project tsconfig.check.json",
 		"prepare": "husky",
-		"test": "tsx --test --test-concurrency=1 test/**/*.test.ts"
+		"test": "tsx --test --test-concurrency=1 test/**/*.test.ts",
+		"install-global": "npm install -g ."
 	},
 	"files": [
 		"dist/**/*",
@@ -40,12 +41,12 @@
 		"@types/node": "^22.10.5",
 		"husky": "^9.1.7",
 		"tsx": "^4.20.3",
-		"typescript": "^5.9.2"
+		"typescript": "^5.9.2",
+		"@anthropic-ai/claude-code": "^1.0.77",
+		"@anthropic-ai/sdk": "^0.60.0"
 	},
 	"types": "./dist/index.d.ts",
 	"dependencies": {
-		"@anthropic-ai/claude-code": "^1.0.77",
-		"@anthropic-ai/sdk": "^0.60.0",
 		"@modelcontextprotocol/sdk": "^1.17.2",
 		"@xterm/headless": "^5.5.0",
 		"chalk": "^5.5.0",
